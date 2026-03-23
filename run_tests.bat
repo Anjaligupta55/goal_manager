@@ -1,0 +1,6 @@
+@echo off
+echo Re-installing vitest 4...
+call npm install -D vitest@^4.1.0
+echo Running tests...
+call npx vitest run
+echo Done.
