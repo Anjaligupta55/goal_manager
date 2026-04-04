@@ -1,14 +1,10 @@
 // App.jsx
-// ─────────────────────────────────────────────────────────
 // Component Drilling Tree:
-//
 //   App  (state lives here)
 //   ├── StatsBar      ← receives goals[]
 //   ├── GoalInput     ← receives inputValue, onInputChange, onAddGoal
 //   └── GoalList      ← receives goals[], onMarkDone, onDelete
 //         └── GoalItem  ← receives goal, index, onMarkDone, onDelete
-// ─────────────────────────────────────────────────────────
-
 import { useState } from 'react';
 import GoalInput from './components/GoalInput';
 import GoalList  from './components/GoalList';
